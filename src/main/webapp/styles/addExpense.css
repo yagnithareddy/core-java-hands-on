@@ -1,0 +1,120 @@
+body, html {
+    height: 100%;
+    margin: 0;
+    padding: 0;
+    font-family: Arial, sans-serif;
+    background-color: #f4f4f4;
+    box-sizing: border-box;
+    overflow: hidden;
+}
+
+.header {
+    background: #fff;
+    position: relative;
+    text-align: center;
+    padding: 0;
+}
+
+.header-line {
+    height: 6px;
+    background: #007bff;
+    width: 100%;
+}
+
+.header-content {
+    background: #fff;
+    position: relative;
+    padding: 10px 20px 0 20px;
+}
+
+.header-content h1 {
+    margin: 0;
+    font-size: 2.2em;
+    padding: 8px 0 12px 0;
+    letter-spacing: 1px;
+    color: #007bff;
+    font-family: 'Poppins', 'Segoe UI', Arial, sans-serif;
+    font-weight: 700;
+}
+
+.add-expense-page-container {
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -55%);
+    width: 370px;
+    background: #fff;
+    border-radius: 8px;
+    box-shadow: 0 4px 16px rgba(0,0,0,0.07);
+    padding: 32px 28px 22px 28px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+.add-expense-page-container h2 {
+    margin-top: 0;
+    margin-bottom: 24px;
+    color: #007bff;
+    font-family: 'Poppins', 'Segoe UI', Arial, sans-serif;
+    font-size: 1.4em;
+    font-weight: 700;
+}
+
+.add-form-main {
+    width: 100%;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+.form-row {
+    width: 100%;
+    display: flex;
+    align-items: center;
+    margin-bottom: 18px;
+    justify-content: center;
+}
+
+.form-row label {
+    width: 110px;
+    font-weight: bold;
+    color: #007bff;
+    margin-right: 12px;
+    text-align: right;
+}
+
+.form-row input {
+    width: 60%;
+    padding: 7px 10px;
+    border: 1px solid #007bff;
+    border-radius: 4px;
+    font-size: 1em;
+}
+
+.submit-btn {
+    background-color: #007bff;
+    color: #fff;
+    font-family: 'Poppins', 'Segoe UI', Arial, sans-serif;
+    font-weight: 700;
+    border: none;
+    border-radius: 4px;
+    padding: 8px 18px;
+    font-size: 1em;
+    cursor: pointer;
+    transition: background 0.2s;
+}
+
+.submit-btn:hover {
+    background-color: #0056b3;
+}
+
+footer {
+    text-align: center;
+    padding: 10px;
+    background-color: #f4f4f4;
+    position: fixed;
+    width: 100%;
+    bottom: 0;
+    left: 0;
+}
